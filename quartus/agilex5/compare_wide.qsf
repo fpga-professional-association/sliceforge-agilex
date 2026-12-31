@@ -1,0 +1,20 @@
+set_global_assignment -name FAMILY "Agilex 5"
+set_global_assignment -name DEVICE A5ED065AB32AE1V
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name LAST_QUARTUS_VERSION "26.1.0 Pro Edition"
+
+
+########### Bank 3A -- 25 MHz oscillator #####################################
+
+########### Bank 5A/5B (3.3V) -- LEDs ########################################
+
+
+set_global_assignment -name TOP_LEVEL_ENTITY compare
+set_global_assignment -name VERILOG_FILE compare.v
+set_global_assignment -name SDC_FILE compare.sdc
+set_global_assignment -name ALLOW_REGISTER_RETIMING OFF
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 6
+set_global_assignment -name VERILOG_FILE ../../rtl/sf_mul12.v
+set_global_assignment -name VERILOG_FILE ../../rtl/sf_mul16.v
+set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
+set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"

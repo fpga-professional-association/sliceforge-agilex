@@ -1,0 +1,10 @@
+# Synthesis only, Quartus Prime Pro 26.1, A5ED065AB32AE1V, same source as quartus/compare and quartus/compare_wide.
+# ALUTs per multiplier, identical for all 16 copies. d = a*b, s = SliceForge-style.
+d4 14
+s4 17
+d8 60
+s8 66
+d12 146
+s12 150
+d16 241
+s16 266

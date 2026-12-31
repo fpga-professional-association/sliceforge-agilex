@@ -1,0 +1,5 @@
+# Vivado 2025.2 xc7a100tcsg324-1 kind=sff slices=15850 luts=63400 dsps=240
+sff W=4 slices=3 luts=12 dsps=0 delay=3.99
+sff W=8 slices=15 luts=54 dsps=0 delay=7.22
+sff W=12 slices=34 luts=130 dsps=0 delay=7.55
+sff W=16 slices=62 luts=244 dsps=0 delay=8.46
