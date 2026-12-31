@@ -1,0 +1,4 @@
+|f12| n=16 needed=61.6 placed=62.7 aluts=146.0
+|f16| n=16 needed=106.2 placed=106.5 aluts=242.0
+|f4| n=16 needed=3.7 placed=3.7 aluts=14.0
+|f8| n=16 needed=22.7 placed=22.8 aluts=61.0

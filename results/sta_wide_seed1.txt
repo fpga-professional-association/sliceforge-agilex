@@ -1,0 +1,112 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+    Info: Copyright (C) 2026  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Thu Dec 31 14:32:01 2026
+    Info: System process ID: 21784
+Info: Command: quartus_sta -t corners.tcl compare
+Info: Quartus(args): compare
+Info (20032): Parallel compilation is enabled and will use up to 6 processors
+Info (16677): Loading final database.
+Info (16734): Loading "final" snapshot for partition "root_partition".
+Info (16678): Successfully loaded final database: elapsed time is 00:00:03.
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (19539): Reading the HDL-embedded SDC files elapsed 00:00:00.
+Info (332104): Reading SDC File: 'compare.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (19449): Reading SDC files elapsed 00:00:00.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+CORNER Slow fix6 100C Model | d12 setup slack -1.583
+CORNER Slow fix6 100C Model | d12 hold slack 0.343
+CORNER Slow fix6 100C Model | s12 setup slack -2.000
+CORNER Slow fix6 100C Model | s12 hold slack 0.247
+CORNER Slow fix6 100C Model | d16 setup slack -1.999
+CORNER Slow fix6 100C Model | d16 hold slack 0.240
+CORNER Slow fix6 100C Model | s16 setup slack -2.114
+CORNER Slow fix6 100C Model | s16 hold slack 0.093
+CORNER Slow fix6 0C Model | d12 setup slack -2.648
+CORNER Slow fix6 0C Model | d12 hold slack 0.422
+CORNER Slow fix6 0C Model | s12 setup slack -3.102
+CORNER Slow fix6 0C Model | s12 hold slack 0.294
+CORNER Slow fix6 0C Model | d16 setup slack -3.196
+CORNER Slow fix6 0C Model | d16 hold slack 0.312
+CORNER Slow fix6 0C Model | s16 setup slack -3.243
+CORNER Slow fix6 0C Model | s16 hold slack 0.137
+CORNER Slow fix6a 0C Model | d12 setup slack -2.619
+CORNER Slow fix6a 0C Model | d12 hold slack 0.420
+CORNER Slow fix6a 0C Model | s12 setup slack -3.082
+CORNER Slow fix6a 0C Model | s12 hold slack 0.294
+CORNER Slow fix6a 0C Model | d16 setup slack -3.173
+CORNER Slow fix6a 0C Model | d16 hold slack 0.311
+CORNER Slow fix6a 0C Model | s16 setup slack -3.231
+CORNER Slow fix6a 0C Model | s16 hold slack 0.134
+CORNER Fast fix6 0C Model | d12 setup slack 0.796
+CORNER Fast fix6 0C Model | d12 hold slack 0.150
+CORNER Fast fix6 0C Model | s12 setup slack 0.575
+CORNER Fast fix6 0C Model | s12 hold slack 0.108
+CORNER Fast fix6 0C Model | d16 setup slack 0.610
+CORNER Fast fix6 0C Model | d16 hold slack 0.102
+CORNER Fast fix6 0C Model | s16 setup slack 0.566
+CORNER Fast fix6 0C Model | s16 hold slack 0.029
+Error (23035): Tcl error: Options are mutually exclusive: -stdout and -summary. Specify only one of the two options.
+---------------------------------------------------------------------------
+
+Usage: report_ucp [-h] [-help] [-long_help] [-append] [-file <name>] [-panel_name <name>] [-stdout] [-summary]
+
+        -h: Quick usage
+        -help: Short help
+        -long_help: Long help with examples and possible return values
+
+        -append: If output is sent to a file, this option appends the result to that file.  Otherwise, the file is overwritten. This option is not supported for HTML files.
+        -file <name>: Sends the results to an ASCII or HTML file. Depending on the extension
+        -panel_name <name>: Sends the results to the panel and specifies the name of the new panel
+        -stdout: Send output to stdout, via messages.  You only need to use this option if you have selected another output format, such as a file, and would also like to receive messages.
+        -summary: Generate everything except for the detailed paths panels.
+
+---------------------------------------------------------------------------
+
+    while executing
+"report_ucp -summary -stdout"
+    (file "corners.tcl" line 10)
+------------------------------------------------
+Options are mutually exclusive: -stdout and -summary. Specify only one of the two options.
+---------------------------------------------------------------------------
+
+Usage: report_ucp [-h] [-help] [-long_help] [-append] [-file <name>] [-panel_name <name>] [-stdout] [-summary]
+
+        -h: Quick usage
+        -help: Short help
+        -long_help: Long help with examples and possible return values
+
+        -append: If output is sent to a file, this option appends the result to that file.  Otherwise, the file is overwritten. This option is not supported for HTML files.
+        -file <name>: Sends the results to an ASCII or HTML file. Depending on the extension
+        -panel_name <name>: Sends the results to the panel and specifies the name of the new panel
+        -stdout: Send output to stdout, via messages.  You only need to use this option if you have selected another output format, such as a file, and would also like to receive messages.
+        -summary: Generate everything except for the detailed paths panels.
+
+---------------------------------------------------------------------------
+
+    while executing
+"report_ucp -summary -stdout"
+    (file "corners.tcl" line 10)
+------------------------------------------------
+Error (23031): Evaluation of Tcl script corners.tcl unsuccessful
+Error: Quartus Prime Timing Analyzer was unsuccessful. 2 errors, 0 warnings
+    Error: Peak virtual memory: 1013 megabytes
+    Error: Processing ended: Thu Dec 31 14:32:07 2026
+    Error: Elapsed time: 00:00:06
+    Error: System process ID: 21784

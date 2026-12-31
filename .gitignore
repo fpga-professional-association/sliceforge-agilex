@@ -9,3 +9,4 @@ quartus/**/*.dot
 quartus/**/sum.txt
 quartus/**/serv_req_info.txt
 quartus/**/*.qws
+quartus/**/ucp.txt

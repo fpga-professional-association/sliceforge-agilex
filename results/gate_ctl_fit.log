@@ -1,0 +1,89 @@
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+    Info: Copyright (C) 2026  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Thu Dec 31 14:27:28 2026
+    Info: System process ID: 22380
+Info: Command: quartus_fit gate
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = gate
+Info: Revision = gate
+Info (16677): Loading synthesized database.
+Info (16734): Loading "synthesized" snapshot for partition "root_partition".
+Info (16678): Successfully loaded synthesized database: elapsed time is 00:00:03.
+Info (119006): Selected device A3CY100BM16AE7S for design "gate"
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (171004): Fitter is performing a Standard Fit compilation using maximum Fitter effort to optimize design performance
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (12262): Starting Fitter periphery placement operations
+Info (12290): Loading the periphery placement data.
+Info (12291): Periphery placement data loaded: elapsed time is 00:00:22
+Info (12627): Pin ~ALTERA_AS_DATA1~ is reserved at location AK9
+Info (12627): Pin ~ALTERA_AS_nCSO0,ALTERA_MSEL0~ is reserved at location AH12
+Info (12627): Pin ~ALTERA_AS_DATA2~ is reserved at location AF14
+Info (12627): Pin ~ALTERA_AS_DATA0~ is reserved at location AE10
+Info (12627): Pin ~ALTERA_AS_CLK~ is reserved at location AH10
+Info (12627): Pin ~ALTERA_AS_nCSO2,ALTERA_MSEL1~ is reserved at location AK10
+Info (12627): Pin ~ALTERA_AS_nCSO1,ALTERA_MSEL2~ is reserved at location AJ9
+Info (12627): Pin ~ALTERA_AS_DATA3~ is reserved at location AG14
+Info (12627): Pin ~ALTERA_AS_nCSO3~ is reserved at location AF13
+Info (12627): Pin ~ALTERA_AS_nRST~ is reserved at location AG13
+Warning (25315): Some pins are missing drive strength (current strength), termination and/or slew rate assignments. Refer to the I/O Assignment Warnings report for details.
+Info (16210): Plan updated with currently enabled project assignments.
+Info (12295): Periphery placement of all unplaced cells complete: elapsed time is 00:00:00
+Internal Error: Sub-system: LAB, File: /quartus/legality/lab/lab_fm_40_config_creator_module.cpp, Line: 1509
+An illegal ALE was detected.
+A modification to the atom netlist that was not legalized was made in Stage: Plan
+Save any *json and *dot files generated at the time of this IE. Check debug output for next steps.
+ALE atoms:
+	0: g[0].b|u (0) : tennm_lcell_comb
+	1: unoccupied
+	2: unoccupied
+	3: g[1].b|u (1) : tennm_lcell_comb
+	4: unoccupied
+	5: unoccupied
+
+Stack Trace:
+  Quartus          0xc4ed6: `LAB_CONFIG_CREATOR_MODULE_FALCONMESA_40::populate_config_nonempty'::`75'::<lambda_4>::operator()<char const *,char const *> + 0x66 (legality_lab)
+  Quartus          0xc4b30: LAB_CONFIG_CREATOR_MODULE_FALCONMESA_40::populate_config_nonempty + 0x1740 (legality_lab)
+  Quartus          0xbe19e: LAB_CONFIG_CREATOR_MODULE_FALCONMESA_40::populate_config + 0x8e (legality_lab)
+  Quartus          0x78c80: U2B2_MODULE::populate_config + 0x80 (db_u2b2_core)
+  Quartus          0x59d55: U2B2_DIRECTOR::populate_configs_fn + 0xd5 (db_u2b2_core)
+  Quartus          0x46f03: `U2B2_DIRECTOR::populate_configs'::`2'::<lambda_1>::operator() + 0x273 (db_u2b2_core)
+  Quartus          0x59bd9: U2B2_DIRECTOR::populate_configs + 0x349 (db_u2b2_core)
+  Quartus          0x61d06: u2b2_work_on_layer_fn + 0xe6 (db_u2b2_core)
+  Quartus          0x6292e: U2B2_DIRECTOR::work_translation_unit + 0x10e (db_u2b2_core)
+  Quartus         0x1cb9de: PTI_CELL_ANNOTATOR::annotate_cell_timing_for_bcm + 0x1ce (tsm_pti)
+  Quartus         0x1beef8: `work_callback<tbb::detail::d1::feeder<PTI_PARALLEL_WORK_OBJECT *> >'::`2'::<lambda_1>::operator() + 0x48 (tsm_pti)
+  Quartus         0x1c08ac: tbb::detail::d1::task_arena_function<`work_callback<tbb::detail::d1::feeder<PTI_PARALLEL_WORK_OBJECT *> >'::`2'::<lambda_1>,void>::operator() + 0xc (tsm_pti)
+  Quartus           0x5557: tbb::detail::r1::isolate_within_arena + 0x57 (tbb12)
+  Quartus         0x1c22fc: tbb::detail::d1::start_for<tbb::detail::d1::blocked_range<unsigned __int64>,tbb::detail::d2::parallel_for_body_wrapper<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<PTI_PARALLEL_WORK_OBJECT *> > >,`PTI_PARALLEL_DAT::work'::`28'::<lambda_5>,PTI_PARALLEL_WORK_OBJECT *>,tbb::detail::d1::auto_partitioner const >::run_body + 0x8c (tsm_pti)
+  Quartus         0x1c2245: tbb::detail::d1::dynamic_grainsize_mode<tbb::detail::d1::adaptive_mode<tbb::detail::d1::auto_partition_type> >::work_balance<tbb::detail::d1::start_for<tbb::detail::d1::blocked_range<unsigned __int64>,tbb::detail::d2::parallel_for_body_wrapper<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<PTI_PARALLEL_WORK_OBJECT *> > >,`PTI_PARALLEL_DAT::work'::`28'::<lambda_5>,PTI_PARALLEL_WORK_OBJECT *>,tbb::detail::d1::auto_partitioner const >,tbb::detail::d1::blocked_range<unsigned __int64> > + 0x3c5 (tsm_pti)
+  Quartus         0x1c1919: tbb::detail::d1::start_for<tbb::detail::d1::blocked_range<unsigned __int64>,tbb::detail::d2::parallel_for_body_wrapper<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<PTI_PARALLEL_WORK_OBJECT *> > >,`PTI_PARALLEL_DAT::work'::`28'::<lambda_5>,PTI_PARALLEL_WORK_OBJECT *>,tbb::detail::d1::auto_partitioner const >::execute + 0x219 (tsm_pti)
+  Quartus           0x6cdf: tbb::detail::r1::isolate_within_arena + 0x17df (tbb12)
+  Quartus           0x366d: tbb::detail::r1::is_tbbmalloc_used + 0x17bd (tbb12)
+  Quartus          0x126bc: tbb::detail::r1::global_control_active_value + 0x7bfc (tbb12)
+  Quartus          0x14794: tbb::detail::r1::set_end_of_input + 0x594 (tbb12)
+  Quartus          0x1472a: tbb::detail::r1::set_end_of_input + 0x52a (tbb12)
+  Quartus          0x2cd2f: wcsrchr + 0x14f (ucrtbase)
+  Quartus          0x2dda6: BaseThreadInitThunk + 0x16 (KERNEL32)
+  Quartus          0xc9c6b: RtlUserThreadStart + 0x2b (ntdll)
+
+End-trace
+
