@@ -1,0 +1,117 @@
+digraph netlist {
+
+	rankdir=LR;
+
+
+	// Blocks
+	block000 [shape=Mrecord, label="{{} | ALM Inputs | {<opin000>OPin 0 | <opin001>OPin 1 | <opin002>OPin 2 | <opin003>OPin 3 | <opin004>OPin 4 | <opin005>OPin 5 | <opin006>OPin 6 | <opin007>OPin 7 | <opin008>OPin 8 | <opin009>OPin 9 | <opin010>OPin 10 | <opin011>OPin 11 | <opin012>OPin 12 | <opin013>OPin 13 | <opin014>OPin 14 | <opin015>OPin 15 | <opin016>OPin 16 | <opin017>OPin 17 | <opin018>OPin 18 | <opin019>OPin 19 | <opin020>OPin 20 | <opin021>OPin 21 | <opin022>OPin 22 | <opin023>OPin 23 | <opin024>OPin 24 | <opin025>OPin 25 | <opin026>OPin 26 | <opin027>OPin 27 | <opin028>OPin 28 | <opin029>OPin 29 }}"];
+	block001 [shape=Mrecord, label="{{<ipin000>IPin 0 | <ipin001>IPin 1 | <ipin002>IPin 2 | <ipin003>IPin 3 | <ipin004>IPin 4 | <ipin005>IPin 5 | <ipin006>IPin 6 | <ipin007>IPin 7 | <ipin008>IPin 8 | <ipin009>IPin 9 | <ipin010>IPin 10 | <ipin011>IPin 11 | <ipin012>IPin 12 | <ipin013>IPin 13 | <ipin014>IPin 14 | <ipin015>IPin 15 | <ipin016>IPin 16 | <ipin017>IPin 17 | <ipin018>IPin 18 | <ipin019>IPin 19 | <ipin020>IPin 20 | <ipin021>IPin 21 | <ipin022>IPin 22 | <ipin023>IPin 23 | <ipin024>IPin 24 | <ipin025>IPin 25 | <ipin026>IPin 26 | <ipin027>IPin 27 | <ipin028>IPin 28 | <ipin029>IPin 29 } | ALM Outputs | {}}"];
+	block002 [shape=Mrecord, label="{{<ipin000>Input } | LEIM A | {<opin000>Output }}"];
+	block003 [shape=Mrecord, label="{{<ipin000>Input } | LEIM B | {<opin000>Output }}"];
+	block004 [shape=Mrecord, label="{{<ipin000>Input } | LEIM C0 | {<opin000>Output }}"];
+	block005 [shape=Mrecord, label="{{<ipin000>Input } | LEIM C1 | {<opin000>Output }}"];
+	block006 [shape=Mrecord, label="{{<ipin000>Input } | LEIM D0 | {<opin000>Output }}"];
+	block007 [shape=Mrecord, label="{{<ipin000>Input } | LEIM D1 | {<opin000>Output }}"];
+	block008 [shape=Mrecord, label="{{<ipin000>Input } | LEIM E | {<opin000>Output }}"];
+	block009 [shape=Mrecord, label="{{<ipin000>Input } | LEIM F | {<opin000>Output }}"];
+	block010 [shape=Mrecord, label="{{<ipin000>A | <ipin001>B | <ipin002>C | <ipin003>D | <ipin004>E | <ipin005>CIN } | LUT0 | {<opin000>COMBOUT | <opin001>COUT | <opin002>SUMOUT }}"];
+	block011 [shape=Mrecord, label="{{<ipin000>A | <ipin001>B | <ipin002>C | <ipin003>D | <ipin004>E | <ipin005>CIN } | LUT1 | {<opin000>COMBOUT | <opin001>COUT | <opin002>SUMOUT }}"];
+	block012 [shape=Mrecord, label="{{<ipin000>D | <ipin001>SDATA | <ipin002>ACLR | <ipin003>SCLR | <ipin004>IPin 4 | <ipin005>ENA | <ipin006>CLOCK } | FF0 | {<opin000>Q }}"];
+	block013 [shape=Mrecord, label="{{<ipin000>D | <ipin001>SDATA | <ipin002>ACLR | <ipin003>SCLR | <ipin004>IPin 4 | <ipin005>ENA | <ipin006>CLOCK } | FF1 | {<opin000>Q }}"];
+	block014 [shape=Mrecord, label="{{<ipin000>D | <ipin001>SDATA | <ipin002>ACLR | <ipin003>SCLR | <ipin004>IPin 4 | <ipin005>ENA | <ipin006>CLOCK } | FF2 | {<opin000>Q }}"];
+	block015 [shape=Mrecord, label="{{<ipin000>D | <ipin001>SDATA | <ipin002>ACLR | <ipin003>SCLR | <ipin004>IPin 4 | <ipin005>ENA | <ipin006>CLOCK } | FF3 | {<opin000>Q }}"];
+	block016 [shape=Mrecord, label="{{<ipin000>COMBOUT | <ipin001>REGOUT } | LE Output Mux 0 | {<opin000>Out }}"];
+	block017 [shape=Mrecord, label="{{<ipin000>COMBOUT | <ipin001>REGOUT } | LE Output Mux 1 | {<opin000>Out }}"];
+	block018 [shape=Mrecord, label="{{<ipin000>COMBOUT | <ipin001>REGOUT } | LE Output Mux 2 | {<opin000>Out }}"];
+	block019 [shape=Mrecord, label="{{<ipin000>COMBOUT | <ipin001>REGOUT } | LE Output Mux 3 | {<opin000>Out }}"];
+	block020 [shape=Mrecord, label="{{<ipin000>CE_TOP | <ipin001>CE_BOT | <ipin002>SCLR_TOP | <ipin003>SCLR_BOT | <ipin004>SCLR0_TOP | <ipin005>SCLR0_BOT | <ipin006>ACLR_TOP | <ipin007>ACLR_BOT | <ipin008>CLOCK0 | <ipin009>CLOCK1 | <ipin010>CARRY_IN } | Lab Control In | {<opin000>CE_TOP | <opin001>CE_BOT | <opin002>SCLR_TOP | <opin003>SCLR_BOT | <opin004>SCLR1_TOP | <opin005>SCLR1_BOT | <opin006>ACLR_TOP | <opin007>ACLR_BOT | <opin008>CLOCK0 | <opin009>CLOCK1 | <opin010>CARRY_IN }}"];
+	block021 [shape=Mrecord, label="{{<ipin000>CARRY_OUT } | Lab Control Out | {<opin000>CARRY_OUT }}"];
+	block022 [shape=Mrecord, label="{{<ipin000>IPin 0 | <ipin001>IPin 1 | <ipin002>IPin 2 | <ipin003>IPin 3 | <ipin004>IPin 4 | <ipin005>IPin 5 | <ipin006>IPin 6 | <ipin007>IPin 7 | <ipin008>IPin 8 | <ipin009>IPin 9 | <ipin010>IPin 10 | <ipin011>IPin 11 | <ipin012>IPin 12 | <ipin013>IPin 13 | <ipin014>IPin 14 | <ipin015>IPin 15 | <ipin016>IPin 16 | <ipin017>IPin 17 | <ipin018>IPin 18 | <ipin019>IPin 19 | <ipin020>IPin 20 | <ipin021>IPin 21 | <ipin022>IPin 22 | <ipin023>IPin 23 | <ipin024>IPin 24 | <ipin025>IPin 25 | <ipin026>IPin 26 | <ipin027>IPin 27 | <ipin028>IPin 28 | <ipin029>IPin 29 } | A2C Reservation Block | {<opin000>OPin 0 | <opin001>OPin 1 | <opin002>OPin 2 | <opin003>OPin 3 | <opin004>OPin 4 | <opin005>OPin 5 | <opin006>OPin 6 | <opin007>OPin 7 | <opin008>OPin 8 | <opin009>OPin 9 | <opin010>OPin 10 | <opin011>OPin 11 | <opin012>OPin 12 | <opin013>OPin 13 | <opin014>OPin 14 | <opin015>OPin 15 | <opin016>OPin 16 | <opin017>OPin 17 | <opin018>OPin 18 | <opin019>OPin 19 | <opin020>OPin 20 | <opin021>OPin 21 | <opin022>OPin 22 | <opin023>OPin 23 | <opin024>OPin 24 | <opin025>OPin 25 | <opin026>OPin 26 | <opin027>OPin 27 | <opin028>OPin 28 | <opin029>OPin 29 }}"];
+	block023 [shape=Mrecord, label="{{<ipin000>In } | LUT5OUT | {<opin000>Out }}"];
+	block024 [shape=Mrecord, label="{{<ipin000>In } | LUT6OUT | {<opin000>Out }}"];
+	block025 [shape=Mrecord, label="{{<ipin000>MUX_IN } | COMBOUT0 | {<opin000>Out }}"];
+	block026 [shape=Mrecord, label="{{<ipin000>MUX_IN } | COMBOUT1 | {<opin000>Out }}"];
+	block027 [shape=Mrecord, label="{{<ipin000>MUX_IN } | COMBOUT2 | {<opin000>Out }}"];
+	block028 [shape=Mrecord, label="{{<ipin000>MUX_IN } | COMBOUT3 | {<opin000>Out }}"];
+
+	// Intra-ALM connections
+	block002:opin000 -> block010:ipin000 [color=red, style=dashed];
+	block003:opin000 -> block010:ipin001 [color=red, style=dashed];
+	block002:opin000 -> block011:ipin000 [color=red, style=dashed];
+	block003:opin000 -> block011:ipin001 [color=red, style=dashed];
+	block004:opin000 -> block010:ipin002 [color=red, style=dashed];
+	block006:opin000 -> block010:ipin003 [color=red, style=dashed];
+	block008:opin000 -> block010:ipin004 [color=red, style=dashed];
+	block005:opin000 -> block011:ipin002 [color=red, style=dashed];
+	block007:opin000 -> block011:ipin003 [color=red, style=dashed];
+	block009:opin000 -> block011:ipin004 [color=red, style=dashed];
+	block002:opin000 -> block025:ipin000 [color=red, style=dashed];
+	block002:opin000 -> block026:ipin000 [color=red, style=dashed];
+	block003:opin000 -> block027:ipin000 [color=red, style=dashed];
+	block003:opin000 -> block028:ipin000 [color=red, style=dashed];
+	block010:opin000 -> block025:ipin000 [color=red, style=dashed];
+	block010:opin000 -> block026:ipin000 [color=red, style=dashed];
+	block011:opin000 -> block027:ipin000 [color=red, style=dashed];
+	block011:opin000 -> block028:ipin000 [color=red, style=dashed];
+	block010:opin002 -> block025:ipin000 [color=red, style=dashed];
+	block010:opin002 -> block026:ipin000 [color=red, style=dashed];
+	block011:opin002 -> block027:ipin000 [color=red, style=dashed];
+	block011:opin002 -> block028:ipin000 [color=red, style=dashed];
+	block025:opin000 -> block012:ipin000 [color=red, style=dashed];
+	block026:opin000 -> block013:ipin000 [color=red, style=dashed];
+	block027:opin000 -> block014:ipin000 [color=red, style=dashed];
+	block028:opin000 -> block015:ipin000 [color=red, style=dashed];
+	block025:opin000 -> block016:ipin000 [color=red, style=dashed];
+	block012:opin000 -> block016:ipin001 [color=red, style=dashed];
+	block026:opin000 -> block017:ipin000 [color=red, style=dashed];
+	block013:opin000 -> block017:ipin001 [color=red, style=dashed];
+	block027:opin000 -> block018:ipin000 [color=red, style=dashed];
+	block014:opin000 -> block018:ipin001 [color=red, style=dashed];
+	block028:opin000 -> block019:ipin000 [color=red, style=dashed];
+	block015:opin000 -> block019:ipin001 [color=red, style=dashed];
+	block020:opin000 -> block012:ipin005 [color=red, style=dashed];
+	block020:opin000 -> block013:ipin005 [color=red, style=dashed];
+	block020:opin001 -> block014:ipin005 [color=red, style=dashed];
+	block020:opin001 -> block015:ipin005 [color=red, style=dashed];
+	block020:opin002 -> block012:ipin003 [color=red, style=dashed];
+	block020:opin002 -> block013:ipin003 [color=red, style=dashed];
+	block020:opin003 -> block014:ipin003 [color=red, style=dashed];
+	block020:opin003 -> block015:ipin003 [color=red, style=dashed];
+	block020:opin004 -> block012:ipin004 [color=red, style=dashed];
+	block020:opin004 -> block013:ipin004 [color=red, style=dashed];
+	block020:opin005 -> block014:ipin004 [color=red, style=dashed];
+	block020:opin005 -> block015:ipin004 [color=red, style=dashed];
+	block020:opin006 -> block012:ipin002 [color=red, style=dashed];
+	block020:opin006 -> block013:ipin002 [color=red, style=dashed];
+	block020:opin007 -> block014:ipin002 [color=red, style=dashed];
+	block020:opin007 -> block015:ipin002 [color=red, style=dashed];
+	block020:opin008 -> block012:ipin006 [color=red, style=dashed];
+	block020:opin008 -> block013:ipin006 [color=red, style=dashed];
+	block020:opin008 -> block014:ipin006 [color=red, style=dashed];
+	block020:opin008 -> block015:ipin006 [color=red, style=dashed];
+	block020:opin009 -> block012:ipin006 [color=red, style=dashed];
+	block020:opin009 -> block013:ipin006 [color=red, style=dashed];
+	block020:opin009 -> block014:ipin006 [color=red, style=dashed];
+	block020:opin009 -> block015:ipin006 [color=red, style=dashed];
+	block020:opin010 -> block010:ipin005 [color=red, style=dashed];
+	block011:opin001 -> block021:ipin000 [color=red, style=dashed];
+
+	// Absorbable dedicated connections
+	block010:opin001 -> block011:ipin005 [color=blue, style=dashed];
+
+	// Connections
+	block000:opin001 -> block010:ipin005 [color=red, style=bold];
+	block000:opin002 -> block010:ipin000 [color=red, style=bold];
+	block000:opin003 -> block010:ipin001 [color=red, style=bold];
+	block000:opin004 -> block010:ipin002 [color=red, style=bold];
+	block000:opin005 -> block010:ipin003 [color=red, style=bold];
+	block000:opin006 -> block011:ipin005 [color=red, style=bold];
+	block000:opin008 -> block011:ipin000 [color=red, style=bold];
+	block000:opin009 -> block011:ipin001 [color=red, style=bold];
+	block000:opin010 -> block011:ipin002 [color=red, style=bold];
+	block000:opin011 -> block011:ipin003 [color=red, style=bold];
+	block010:opin001 -> block001:ipin006 [color=red, style=bold];
+	block010:opin002 -> block001:ipin007 [color=red, style=bold];
+	block011:opin001 -> block001:ipin012 [color=red, style=bold];
+	block011:opin002 -> block001:ipin013 [color=red, style=bold];
+}

@@ -1,0 +1,11 @@
+__pycache__/
+quartus/**/output_files/
+quartus/**/qdb/
+quartus/**/dni/
+quartus/**/simulation/
+quartus/**/*.log
+quartus/**/*.json
+quartus/**/*.dot
+quartus/**/sum.txt
+quartus/**/serv_req_info.txt
+quartus/**/*.qws
